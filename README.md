@@ -40,6 +40,27 @@ O sistema utiliza conceitos avançados de **Programação Orientada a Objetos (P
     ```bash
     python simulador.py
     ```
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+**sustentabilidade**
+    
+Para otimizar a infraestrutura de recarga de veículos elétricos e mitigar os principais desafios operacionais, o projeto incorpora soluções inteligentes fundamentadas nos principais problemas baseados em nossas pesquisas
 
+ Algoritmo de Balanceamento de Carga Dinâmico
+
+Funcionamento: Sistema de monitoramento em tempo real que analisa a demanda energética total da edificação. O algoritmo distribui dinamicamente para os carregadores apenas a potência excedente ("a sobra"). Caso haja um pico de consumo no prédio (como o acionamento de elevadores), a potência enviada aos veículos é reduzida instantaneamente.
+
+Impacto: Elimina o risco de sobrecarga na rede elétrica e apagões, otimizando o uso da infraestrutura local sem a necessidade de reformas caras ou aumento na contratação de demanda de energia.
+
+ Integração de Gateway de Pagamento Via API
+
+Funcionamento: Implementação de protocolos abertos de comunicação para conectar a estação de recarga diretamente às APIs de instituições bancárias e carteiras digitais. Isso viabiliza transações financeiras automáticas via métodos modernos como PIX e cartões de crédito/débito.
+
+Impacto: Automatiza integralmente o processo de cobrança, reduzindo drasticamente o custo operacional de faturamento e garantindo total transparência e conveniência para o usuário final.
+
+ IA Preditiva para Manutenção e Consumo
+
+Funcionamento: Utilização de modelos de aprendizado de máquina (Machine Learning) alimentados por dados históricos. A inteligência artificial atua em duas frentes: detecta padrões de anomalias que indicam quando um carregador está prestes a falhar e prevê os horários em que a tarifa de energia estará mais barata.
+
+Impacto: Permite agendar manutenções preventivas antes que o equipamento quebre, estendendo sua vida útil, além de proporcionar uma redução de até 30% nos custos operacionais com energia através do carregamento inteligente.
 ---
 **Projeto Acadêmico para a GoodWe** | Desenvolvido por **Felipe Canazza** >
